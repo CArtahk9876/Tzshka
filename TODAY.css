@@ -168,6 +168,7 @@ width: 100px;
 	transform: scale(0.98);
 
 }
+.info-block {
   font-size: 16px;
 
   color: white;
@@ -187,6 +188,7 @@ width: 100px;
   justify-content: center;
 
   align-items: center;
+}
   .container .card p {
 
   font-size: 15px;
